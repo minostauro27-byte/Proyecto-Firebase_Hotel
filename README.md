@@ -3,6 +3,7 @@ Este es un repositorio nuevo ya que en el anterior hubieron varios errores que c
 En esta versión solo existen un par de commits.<br>
 Y a continuación dejo el enlace al repositorio anterior con el fin de dejar evidencia de los todos los commits anteriores.
 Muchas gracias por su atención
+[Repositorio anterior](https://github.com/minostauro27-byte/Proyecto.git)
 # Proyecto Django + Firebase
 Este proyecto es una aplicacion básica de django que implementa diversos servicios de firebase, y que además esta desarrollado con un modelo MVT (Model-View-Template)acerca de un sistema de reservas de un hotel.
 
