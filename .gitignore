@@ -1,0 +1,12 @@
+venv/
+
+__pycache__/
+*.py[cod]
+
+*.sqlite3
+
+.env
+proyecto_grupo/serviceAccountKey.json
+*.json
+staticfiles/
+media/
